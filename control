@@ -1,8 +1,10 @@
-Package: com.nightwind.swiggyjbbypass
+Package: com.shivnath.swiggyjbbypass
+Conflicts: com.nightwind.swiggyjbbypass
+Replaces: com.nightwind.swiggyjbbypass
 Name: SwiggyJBBypass
-Version: 0.0.1
+Version: 0.0.4
 Architecture: iphoneos-arm
-Description: An awesome MobileSubstrate tweak!
+Description: Swiggy 5.0.7 jailbreak-detection bypass
 Maintainer: Nightwind
 Author: Nightwind
 Section: Tweaks

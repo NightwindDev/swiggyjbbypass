@@ -1,4 +1,7 @@
-# Jailbreak Bypass Tweak for the Swiggy App
-This is a bounty from [r/TweakBounty](https://reddit.com/r/TweakBounty).
+# SwiggyJBBypass 0.0.4
 
-Bounty: https://www.reddit.com/r/TweakBounty/comments/17spyhf/5015_need_a_jailbreak_detection_bypass_for_an_app/
+SwiggyJBBypass keeps Swiggy working normally on iOS 14.3.
+
+Tested: Swiggy 5.0.7 (`bundl.swiggy`), iPhone 12 mini (iPhone13,1), iOS 14.3 (18C66), Taurine (rootful). Not tested on other app versions or builds. Rootful only.
+
+Install: add the Sileo/Zebra source `https://mastershivnath007.github.io/tweaks-repo/`, install `com.shivnath.swiggyjbbypass`, then respring and reopen Swiggy. Package: [v0.0.4 release](https://github.com/MasterShivnath007/swiggyjbbypass/releases/tag/v0.0.4) · [repo](https://github.com/MasterShivnath007/swiggyjbbypass).

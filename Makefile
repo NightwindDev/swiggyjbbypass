@@ -1,8 +1,9 @@
-export TARGET := iphone:clang:latest:15.0
-export ARCHS = arm64 arm64e
-export SYSROOT = $(THEOS)/sdks/iPhoneOS14.4.sdk/
+export TARGET := iphone:clang:16.5:14.0
+export ARCHS = arm64
+export DEBUG = 0
+export THEOS ?= /opt/theos
 
-INSTALL_TARGET_PROCESSES = swiggy
+INSTALL_TARGET_PROCESSES = Swiggy
 
 include $(THEOS)/makefiles/common.mk
 

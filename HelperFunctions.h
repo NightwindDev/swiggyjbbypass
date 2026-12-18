@@ -15,6 +15,7 @@ static NSDictionary *dataOfFileCalled(NSString *fileName) {
 }
 
 // Returns an NSDictionary with an overridden boolean value in the inputted NSDictionary
+__attribute__((unused))
 static NSDictionary *dataWithOverridenBoolean(NSDictionary *dictionary, NSString *boolValue, BOOL value) {
 	NSMutableDictionary *mutDict = [dictionary mutableCopy];
 	mutDict[boolValue] = @(value);
